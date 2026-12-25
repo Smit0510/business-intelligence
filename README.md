@@ -1,15 +1,18 @@
 # Business Intelligence & Analytics
 
-This repository showcases my ability to turn raw data into actionable business insights using both predictive modeling and data visualization.
+Data preparation and dashboard projects using Python, Tableau and Power BI.
 
-## Projects Included
+## Hospital readmission: data cleaning
+[Notebook](hospital-readmission/hospital_readmission_data_cleaning.ipynb) that prepares a diabetic patient dataset for readmission analysis: handling missing values and removing sparse columns. It does not yet include a predictive model.
 
-* **Hospital Readmission Risk (Python):** Predictive modeling to identify high-risk patients and reduce hospital readmission rates. 
-* **Airbnb Data Dashboard:** Analysis of Airbnb property data, featuring metrics such as bed availability by region, ratings, and price trends.
-    * **[View Full Airbnb Dashboard (PDF)](https://drive.google.com/file/d/19Lhn4ANEeH6IV0in3URHNyaMn6680Uq4/view?usp=sharing)**
+Data: `diabetic_data.csv` from the UCI "Diabetes 130-US Hospitals" dataset (not included).
 
-## Tech Stack
-* **Analytical Tools:** Python (Pandas, Scikit-Learn), Power BI, Tableau
+## Tableau dashboards
+- [Airbnb dashboard](tableau/Airbnb%20Dashboard.twb) ([PDF view](https://drive.google.com/file/d/19Lhn4ANEeH6IV0in3URHNyaMn6680Uq4/view?usp=sharing))
+- [E-commerce sales dashboard](tableau/E-Commerce%20Sales%20Dashboard.twb)
+- [HR analytics dashboard](tableau/HR%20analytics%20dashboard.twbx)
 
-## Technical Notes
-- Notebook outputs have been cleared for optimal repository performance.
+## Power BI
+Two report files are in the [power-bi](power-bi) folder.
+
+Tableau `.twb` files need their source data to open fully.
